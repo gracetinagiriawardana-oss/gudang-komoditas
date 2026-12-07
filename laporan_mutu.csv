@@ -1,0 +1,13 @@
+batch_id,jenis,varietas,bobot_awal_kg,ka_awal,kategori,bobot_akhir_kg,air_teruapkan_kg,biaya_rp
+K01,gabah,IR64,520.0,14.2,Perlu dikeringkan,518.8,1.2,1270
+K02,jagung,Pioneer,600.0,16.5,Perlu dikeringkan,589.4,10.6,11859
+K03,kedelai,Anjasmoro,300.0,13.8,Perlu dikeringkan,297.2,2.8,3379
+K04,gabah,Ciherang,480.0,16.5,Kritis,466.0,14.0,14651
+K05,jagung,Bisi,700.0,14.5,Baik,700.0,0.0,0
+K06,kedelai,Grobogan,350.0,12.5,Baik,350.0,0.0,0
+K07,gabah,Inpari32,610.0,13.4,Baik,610.0,0.0,0
+K08,jagung,Pioneer,650.0,17.6,Kritis,630.1,19.9,22268
+K09,kedelai,Anjasmoro,280.0,15.4,Kritis,272.3,7.7,9462
+K10,gabah,IR64,450.0,15.0,Perlu dikeringkan,444.8,5.2,5494
+K11,jagung,Bisi,720.0,15.8,Perlu dikeringkan,713.2,6.8,7590
+K12,kedelai,Grobogan,400.0,13.0,Baik,400.0,0.0,0

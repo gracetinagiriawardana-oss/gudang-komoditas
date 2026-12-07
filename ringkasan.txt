@@ -1,0 +1,26 @@
+=== RINGKASAN KOPERASI TANI MAKMUR ===
+Total Batch Diterima: 12
+Batch Ditolak (Kapasitas): ['K13', 'K14']
+Total Bobot Gudang Akhir: 5991.9 kg
+
+-- Bobot Per Jenis Setelah Pengeringan --
+- gabah: 2039.6 kg
+- jagung: 2632.8 kg
+- kedelai: 1319.5 kg
+
+Total Air Diuapkan: 68.1 kg
+Total Biaya Energi: Rp 75,973
+
+-- Analisis Suhu Gudang --
+Suhu Min: 25.9°C, Max: 32.7°C, Rata-rata: 28.97°C
+Jumlah pembacaan melebihi 30.0°C: 9
+Hari ke-1: 6 pembacaan, Pelanggaran >30°C: 1
+Hari ke-2: 6 pembacaan, Pelanggaran >30°C: 2
+Hari ke-3: 6 pembacaan, Pelanggaran >30°C: 1
+Hari ke-4: 6 pembacaan, Pelanggaran >30°C: 3
+Hari ke-5: 6 pembacaan, Pelanggaran >30°C: 2
+
+-- Tiga Batch Pertama Beserta Saran --
+• K01 gabah IR64 518.8 kg KA 14.0% | Saran: Jemur
+• K02 jagung Pioneer 589.4 kg KA 15.0% | Saran: Pipil lalu keringkan
+• K03 kedelai Anjasmoro 297.2 kg KA 13.0% | Saran: Keringkan perlahan

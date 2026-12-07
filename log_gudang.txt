@@ -1,0 +1,7 @@
+[2026-12-07 20:15:53] Program gudang_komoditas.py dijalankan.
+[2026-12-07 20:15:53] Batch K13 ditolak karena melebihi kapasitas gudang.
+[2026-12-07 20:15:53] Batch K14 ditolak karena melebihi kapasitas gudang.
+[2026-12-07 20:22:50] Program dijalankan.
+[2026-12-07 20:24:19] Program gudang_komoditas.py dijalankan.
+[2026-12-07 20:24:19] Batch K13 ditolak karena melebihi kapasitas gudang.
+[2026-12-07 20:24:19] Batch K14 ditolak karena melebihi kapasitas gudang.
